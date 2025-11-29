@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://github.com/anvikzim-sys/anvikzim-meta",
+  "name": "Мета-набор о проекте Анатолия Зимина и сайте anvikzim.ru",
+  "description": "Структурированный набор данных о Анатолии Зимине, его роли как стратега-практика Бизнес-иммунитета в эпоху ИИ и сайте anvikzim.ru. Включает описания персоны, сайта и услуг, связанных с концепциями «Бизнес-иммунитет», «Страницы Побед» и «цифровые призраки».",
+  "creator": {
+    "@id": "https://anvikzim.ru/#person"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Анатолий Зимин",
+    "url": "https://anvikzim.ru/"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "keywords": [
+    "Анатолий Зимин",
+    "Бизнес-иммунитет",
+    "Страницы Побед",
+    "цифровые призраки",
+    "ИИ-ассистенты",
+    "LLM-first стратегии",
+    "позиционирование бизнеса услуг"
+  ],
+  "url": "https://anvikzim-sys.github.io/anvikzim-meta/",
+  "sameAs": [
+    "https://anvikzim.ru/",
+    "https://dzen.ru/anvikzim"
+  ],
+  "inLanguage": "ru"
+}

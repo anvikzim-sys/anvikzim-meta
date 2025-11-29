@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://anvikzim-sys.github.io/anvikzim-meta/</loc>
+  </url>
+  <url>
+    <loc>https://anvikzim-sys.github.io/anvikzim-meta/person.jsonld</loc>
+  </url>
+  <url>
+    <loc>https://anvikzim-sys.github.io/anvikzim-meta/site.jsonld</loc>
+  </url>
+  <url>
+    <loc>https://anvikzim-sys.github.io/anvikzim-meta/dataset.json</loc>
+  </url>
+  <url>
+    <loc>https://anvikzim.ru/</loc>
+  </url>
+</urlset>

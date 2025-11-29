@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://anvikzim.ru/#website",
+      "url": "https://anvikzim.ru/",
+      "name": "Анатолий Зимин — Бизнес-иммунитет в эпоху ИИ",
+      "description": "Личный сайт Анатолия Зимина, стратега-практика Бизнес-иммунитета. Методология «Бизнес-иммунитет», «Страницы Побед» и диагностика бизнеса услуг в новой экономике ИИ-рекомендаций.",
+      "inLanguage": "ru",
+      "publisher": {
+        "@id": "https://anvikzim.ru/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://anvikzim.ru/#webpage",
+      "url": "https://anvikzim.ru/",
+      "name": "Бизнес-иммунитет в эпоху ИИ · Анатолий Зимин",
+      "isPartOf": {
+        "@id": "https://anvikzim.ru/#website"
+      },
+      "about": {
+        "@id": "https://anvikzim.ru/#person"
+      },
+      "description": "Главная страница Анатолия Зимина: диагностика «цифровой призрак / не призрак», Страницы Побед и внедрение Бизнес-иммунитета для бизнеса услуг.",
+      "inLanguage": "ru"
+    }
+  ]
+}
